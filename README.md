@@ -10,13 +10,16 @@ If you found this while looking for a voice, you may use it with credit, under t
 
 | File | Size | Voices |
 | --- | --- | --- |
+| `chibi-tts-kai-int4.gguf` | about 3.0 MB (3,103,200 bytes) | `yamato`, `mio`, `lowyoung`, `kai` |
 | `chibi-tts-lowyoung-int4.gguf` | about 3.0 MB (3,101,632 bytes) | `yamato`, `mio`, `lowyoung` |
 
 - Format: chibi-tts int4 GGUF, for browser (WASM) inference
-- SHA-256: `7a86f621829f3b26bc99ddecc53d375c545fbef23b44eb63b404ca16b925df28`
+- SHA-256 (`chibi-tts-kai-int4.gguf`): `53ca59431b4370e97969627689ff048317fdcb2b40891b392b4f4f37f2b5054e`
+- SHA-256 (`chibi-tts-lowyoung-int4.gguf`): `7a86f621829f3b26bc99ddecc53d375c545fbef23b44eb63b404ca16b925df28`
 - `yamato` / `mio`: chibi-tts の元の声（文章から設計された声）
 - `lowyoung`: うちのこLIFE向けに追加した声。文章で設計した「低めで落ち着いた若い男性の声」で、実在の人の録音・模倣ではありません。
-- `lowyoung` is an additional voice designed from a text caption (a calm, low, young male voice). It is not a recording of, and does not imitate, any real person.
+- `kai`: うちのこLIFE向けに追加した声。文章で設計した「低音でクール、落ち着いていて優しさのある若い男性の声」で、実在の人の録音・模倣ではありません。
+- `lowyoung` and `kai` are additional voices designed from text captions. They are not recordings of, and do not imitate, any real person.
 
 ## 使い方 / Usage
 
@@ -25,7 +28,7 @@ If you found this while looking for a voice, you may use it with credit, under t
 Load a pinned version from the CDN:
 
 ```
-https://cdn.jsdelivr.net/gh/uchinoko70/voice-park@v1.0.0/chibi-tts-lowyoung-int4.gguf
+https://cdn.jsdelivr.net/gh/uchinoko70/voice-park@v1.1.0/chibi-tts-kai-int4.gguf
 ```
 
 ## クレジット表記 / Credit
@@ -45,7 +48,7 @@ Please include the credit above in your app's license / credits screen, or anoth
 Apache License 2.0. See `LICENSE` and `NOTICE.md`.
 
 - chibi-tts (code and weights): Apache-2.0 — https://github.com/simulacra-inc/chibi-tts
-- The additional voice `lowyoung` was created with the chibi-tts `add-voice` flow, using a text-designed reference voice generated with irodori-cpu (Apache-2.0) / Irodori-TTS (MIT).
+- The additional voices `lowyoung` and `kai` were created with the chibi-tts `add-voice` flow, using text-designed reference voices generated with irodori-cpu (Apache-2.0) / Irodori-TTS (MIT).
 
 ## 禁止事項 / Prohibited use
 
