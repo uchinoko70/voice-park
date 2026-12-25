@@ -4,6 +4,8 @@ Uchinoko LIFE Voice Models
 音声モデル: うちのこLIFE公式ボイス (Uchinoko LIFE Voice Models)
 
 This repository distributes chibi-tts voice model files.
+`chibi-tts-sae-int4.gguf` contains the voices `yamato`, `mio`,
+`lowyoung`, `kai`, `shi`, `masaki`, and `sae`.
 `chibi-tts-masaki-int4.gguf` contains the voices `yamato`, `mio`,
 `lowyoung`, `kai`, `shi`, and `masaki`.
 `chibi-tts-suzu-int4.gguf` contains the voices `yamato`, `mio`, and `suzu`.
