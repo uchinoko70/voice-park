@@ -1,15 +1,16 @@
 # うちのこLIFE 公式ボイス / Uchinoko LIFE Voice Models
 
 個人開発のキャラクターチャットアプリ「うちのこLIFE」で使う、ブラウザ内蔵型の音声モデルです。
-ボイスを探している方も、クレジット表記付きで使えます。
+ボイスを探している方も、ライセンス表示付きで使えます。
 
 Voice models for Uchinoko LIFE, a character chat app by an independent creator.
-If you found this while looking for a voice, you may use it with credit, under the license below.
+If you found this while looking for a voice, you may use it with the license notice below, under the license.
 
 ## 入っている声 / Voices
 
 | File | Size | Voices |
 | --- | --- | --- |
+| `chibi-tts-sin-int4.gguf` | about 3.0 MB (3,110,976 bytes) | `yamato`, `mio`, `lowyoung`, `kai`, `shi`, `masaki`, `sae`, `fuuka`, `sin` |
 | `chibi-tts-fuuka-int4.gguf` | about 3.0 MB (3,109,440 bytes) | `yamato`, `mio`, `lowyoung`, `kai`, `shi`, `masaki`, `sae`, `fuuka` |
 | `chibi-tts-sae-int4.gguf` | about 3.0 MB (3,107,872 bytes) | `yamato`, `mio`, `lowyoung`, `kai`, `shi`, `masaki`, `sae` |
 | `chibi-tts-masaki-int4.gguf` | about 3.0 MB (3,106,336 bytes) | `yamato`, `mio`, `lowyoung`, `kai`, `shi`, `masaki` |
@@ -18,18 +19,19 @@ If you found this while looking for a voice, you may use it with credit, under t
 | `chibi-tts-kai-int4.gguf` | about 3.0 MB (3,103,200 bytes) | `yamato`, `mio`, `lowyoung`, `kai` |
 | `chibi-tts-lowyoung-int4.gguf` | about 3.0 MB (3,101,632 bytes) | `yamato`, `mio`, `lowyoung` |
 
-注意: `chibi-tts-fuuka-int4.gguf` と `chibi-tts-suzu-int4.gguf` は別々に学習したモデルです。
-Fuuka側に `suzu` は入っておらず、すず側に `lowyoung` / `kai` / `shi` / `masaki` / `sae` / `fuuka` は入っていません。
+注意: `chibi-tts-sin-int4.gguf` と `chibi-tts-suzu-int4.gguf` は別々に学習したモデルです。
+Sin側に `suzu` は入っておらず、すず側に `lowyoung` / `kai` / `shi` / `masaki` / `sae` / `fuuka` / `sin` は入っていません。
 使う時は、選んだ声に応じてモデルファイルを切り替えてください
-（`yamato` / `mio` / `lowyoung` / `kai` / `shi` / `masaki` / `sae` / `fuuka` はFuuka側、`suzu` はすず側）。
+（`yamato` / `mio` / `lowyoung` / `kai` / `shi` / `masaki` / `sae` / `fuuka` / `sin` はSin側、`suzu` はすず側）。
 今後の声も、別モデルファイルのまま声ごとに切り替える形で追加していきます。
 
-Note: the Fuuka and Suzu files were trained separately. Load the model file
-that contains the selected voice: Fuuka file for `yamato` / `mio` /
-`lowyoung` / `kai` / `shi` / `masaki` / `sae` / `fuuka`, Suzu file for `suzu`.
+Note: the Sin and Suzu files were trained separately. Load the model file
+that contains the selected voice: Sin file for `yamato` / `mio` /
+`lowyoung` / `kai` / `shi` / `masaki` / `sae` / `fuuka` / `sin`, Suzu file for `suzu`.
 Future voices will be added the same way, as separate model files.
 
 - Format: chibi-tts int4 GGUF, for browser (WASM) inference
+- SHA-256 (`chibi-tts-sin-int4.gguf`): `e4f5d0d7ef652bfd9e05331c66f2bf0af4cfb3566ee1e1f2b9adc63d1dfa104a`
 - SHA-256 (`chibi-tts-fuuka-int4.gguf`): `39e009372f7cd9118b6667a17aaa5971be2e1bbb4411e60cf7468811472cc4d1`
 - SHA-256 (`chibi-tts-sae-int4.gguf`): `c09c383d46053d6210d2a29b956a4c299b31ffeba0bc316e82c85345bfe9075f`
 - SHA-256 (`chibi-tts-masaki-int4.gguf`): `04d62bdb928cc35efa1429f202517bc18e294f4a34465e70840c1796f9deea27`
@@ -45,8 +47,9 @@ Future voices will be added the same way, as separate model files.
 - `suzu`: 文章で設計した女性の声
 - `sae`: 文章で設計した「クールで知的でミステリアスな女性の声」
 - `fuuka`: 文章で設計した「クールで凛とした透明感のある若い女性の声」
+- `sin`: 文章で設計した「真っ直ぐで芯のある少年〜青年の声」
 - いずれも実在の人の録音・模倣ではありません。
-- `lowyoung`, `kai`, `shi`, `masaki`, `suzu`, `sae` and `fuuka` are additional voices designed
+- `lowyoung`, `kai`, `shi`, `masaki`, `suzu`, `sae`, `fuuka` and `sin` are additional voices designed
   from text captions. They are not recordings of, and do not imitate, any real person.
 
 ## 使い方 / Usage
@@ -56,13 +59,13 @@ Future voices will be added the same way, as separate model files.
 Load a pinned version from the CDN:
 
 ```
-https://cdn.jsdelivr.net/gh/uchinoko70/voice-park@v1.5.0/chibi-tts-fuuka-int4.gguf
-https://cdn.jsdelivr.net/gh/uchinoko70/voice-park@v1.5.0/chibi-tts-suzu-int4.gguf
+https://cdn.jsdelivr.net/gh/uchinoko70/voice-park@v1.6.0/chibi-tts-sin-int4.gguf
+https://cdn.jsdelivr.net/gh/uchinoko70/voice-park@v1.6.0/chibi-tts-suzu-int4.gguf
 ```
 
-## クレジット表記 / Credit
+## ライセンス表示 / License notice
 
-使う場合は、アプリのライセンス欄・クレジット欄など、利用者が見られる場所に次の表記を入れてください。そのままコピペで大丈夫です。
+使う場合は、アプリのライセンス表示欄など、利用者が見られる場所に次の表記を入れてください。そのままコピペで大丈夫です。
 
 ```
 音声モデル: うちのこLIFE公式ボイス (Uchinoko LIFE Voice Models)
@@ -70,7 +73,7 @@ https://github.com/uchinoko70/voice-park
 chibi-tts (Apache-2.0): https://github.com/simulacra-inc/chibi-tts
 ```
 
-Please include the credit above in your app's license / credits screen, or another place users can see. Copy-paste is fine.
+Please include the license notice above in your app's license screen, or another place users can see. Copy-paste is fine.
 
 ## ライセンス / License
 
