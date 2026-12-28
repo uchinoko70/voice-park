@@ -4,12 +4,13 @@ Uchinoko LIFE Voice Models
 音声モデル: うちのこLIFE公式ボイス (Uchinoko LIFE Voice Models)
 
 This repository distributes chibi-tts voice model files.
+`chibi-tts-mirai-int4.gguf` contains the voices `yamato`, `mio`, `lowyoung`, `kai`, `shi`, `masaki`, `sae`, `fuuka`, `sin`, and `mirai`.
 `chibi-tts-sin-int4.gguf` contains the voices `yamato`, `mio`, `lowyoung`, `kai`, `shi`, `masaki`, `sae`, `fuuka`, and `sin`.
 `chibi-tts-fuuka-int4.gguf` contains the voices `yamato`, `mio`, `lowyoung`, `kai`, `shi`, `masaki`, `sae`, and `fuuka`.
 `chibi-tts-sae-int4.gguf` contains the voices `yamato`, `mio`, `lowyoung`, `kai`, `shi`, `masaki`, and `sae`.
 `chibi-tts-masaki-int4.gguf` contains the voices `yamato`, `mio`, `lowyoung`, `kai`, `shi`, and `masaki`.
 `chibi-tts-suzu-int4.gguf` contains the voices `yamato`, `mio`, and `suzu`.
-The Sin and Suzu files were trained separately; neither contains all voices.
+The Mirai and Suzu files were trained separately; neither contains all voices.
 Earlier files contain subsets of these voices.
 
 When redistributing or using these models in an app, keep this NOTICE
@@ -26,7 +27,7 @@ chibi-tts (Apache-2.0): https://github.com/simulacra-inc/chibi-tts
   Source: https://github.com/simulacra-inc/chibi-tts
   Model: https://huggingface.co/simulacra-inc/chibi-tts
 - `yamato` and `mio` are text-designed voices from chibi-tts.
-- `lowyoung`, `kai`, `shi`, `masaki`, `suzu`, `sae`, `fuuka`, and `sin` are additional voices
+- `lowyoung`, `kai`, `shi`, `masaki`, `suzu`, `sae`, `fuuka`, `sin`, and `mirai` are additional voices
   designed from text captions for Uchinoko LIFE. They are not recordings
   of, and do not imitate, any real person. They were created with the
   chibi-tts `add-voice` flow, using text-designed reference voices

@@ -10,6 +10,7 @@ If you found this while looking for a voice, you may use it with the license not
 
 | File | Size | Voices |
 | --- | --- | --- |
+| `chibi-tts-mirai-int4.gguf` | about 3.0 MB (3,112,544 bytes) | `yamato`, `mio`, `lowyoung`, `kai`, `shi`, `masaki`, `sae`, `fuuka`, `sin`, `mirai` |
 | `chibi-tts-sin-int4.gguf` | about 3.0 MB (3,110,976 bytes) | `yamato`, `mio`, `lowyoung`, `kai`, `shi`, `masaki`, `sae`, `fuuka`, `sin` |
 | `chibi-tts-fuuka-int4.gguf` | about 3.0 MB (3,109,440 bytes) | `yamato`, `mio`, `lowyoung`, `kai`, `shi`, `masaki`, `sae`, `fuuka` |
 | `chibi-tts-sae-int4.gguf` | about 3.0 MB (3,107,872 bytes) | `yamato`, `mio`, `lowyoung`, `kai`, `shi`, `masaki`, `sae` |
@@ -19,18 +20,19 @@ If you found this while looking for a voice, you may use it with the license not
 | `chibi-tts-kai-int4.gguf` | about 3.0 MB (3,103,200 bytes) | `yamato`, `mio`, `lowyoung`, `kai` |
 | `chibi-tts-lowyoung-int4.gguf` | about 3.0 MB (3,101,632 bytes) | `yamato`, `mio`, `lowyoung` |
 
-注意: `chibi-tts-sin-int4.gguf` と `chibi-tts-suzu-int4.gguf` は別々に学習したモデルです。
-Sin側に `suzu` は入っておらず、すず側に `lowyoung` / `kai` / `shi` / `masaki` / `sae` / `fuuka` / `sin` は入っていません。
+注意: `chibi-tts-mirai-int4.gguf` と `chibi-tts-suzu-int4.gguf` は別々に学習したモデルです。
+Mirai側に `suzu` は入っておらず、すず側に `lowyoung` / `kai` / `shi` / `masaki` / `sae` / `fuuka` / `sin` / `mirai` は入っていません。
 使う時は、選んだ声に応じてモデルファイルを切り替えてください
-（`yamato` / `mio` / `lowyoung` / `kai` / `shi` / `masaki` / `sae` / `fuuka` / `sin` はSin側、`suzu` はすず側）。
+（`yamato` / `mio` / `lowyoung` / `kai` / `shi` / `masaki` / `sae` / `fuuka` / `sin` / `mirai` はMirai側、`suzu` はすず側）。
 今後の声も、別モデルファイルのまま声ごとに切り替える形で追加していきます。
 
-Note: the Sin and Suzu files were trained separately. Load the model file
-that contains the selected voice: Sin file for `yamato` / `mio` /
-`lowyoung` / `kai` / `shi` / `masaki` / `sae` / `fuuka` / `sin`, Suzu file for `suzu`.
+Note: the Mirai and Suzu files were trained separately. Load the model file
+that contains the selected voice: Mirai file for `yamato` / `mio` /
+`lowyoung` / `kai` / `shi` / `masaki` / `sae` / `fuuka` / `sin` / `mirai`, Suzu file for `suzu`.
 Future voices will be added the same way, as separate model files.
 
 - Format: chibi-tts int4 GGUF, for browser (WASM) inference
+- SHA-256 (`chibi-tts-mirai-int4.gguf`): `6bb9d13260e5ff85dab3bd69d9c17d6d3fa3078de88f154b25a74b4fee507abf`
 - SHA-256 (`chibi-tts-sin-int4.gguf`): `e4f5d0d7ef652bfd9e05331c66f2bf0af4cfb3566ee1e1f2b9adc63d1dfa104a`
 - SHA-256 (`chibi-tts-fuuka-int4.gguf`): `39e009372f7cd9118b6667a17aaa5971be2e1bbb4411e60cf7468811472cc4d1`
 - SHA-256 (`chibi-tts-sae-int4.gguf`): `c09c383d46053d6210d2a29b956a4c299b31ffeba0bc316e82c85345bfe9075f`
@@ -48,8 +50,9 @@ Future voices will be added the same way, as separate model files.
 - `sae`: 文章で設計した「クールで知的でミステリアスな女性の声」
 - `fuuka`: 文章で設計した「クールで凛とした透明感のある若い女性の声」
 - `sin`: 文章で設計した「真っ直ぐで芯のある少年〜青年の声」
+- `mirai`: 文章で設計した「気強めでツンデレな女の子の声」
 - いずれも実在の人の録音・模倣ではありません。
-- `lowyoung`, `kai`, `shi`, `masaki`, `suzu`, `sae`, `fuuka` and `sin` are additional voices designed
+- `lowyoung`, `kai`, `shi`, `masaki`, `suzu`, `sae`, `fuuka`, `sin` and `mirai` are additional voices designed
   from text captions. They are not recordings of, and do not imitate, any real person.
 
 ## 使い方 / Usage
@@ -59,8 +62,8 @@ Future voices will be added the same way, as separate model files.
 Load a pinned version from the CDN:
 
 ```
-https://cdn.jsdelivr.net/gh/uchinoko70/voice-park@v1.6.0/chibi-tts-sin-int4.gguf
-https://cdn.jsdelivr.net/gh/uchinoko70/voice-park@v1.6.0/chibi-tts-suzu-int4.gguf
+https://cdn.jsdelivr.net/gh/uchinoko70/voice-park@v1.7.0/chibi-tts-mirai-int4.gguf
+https://cdn.jsdelivr.net/gh/uchinoko70/voice-park@v1.7.0/chibi-tts-suzu-int4.gguf
 ```
 
 ## ライセンス表示 / License notice
