@@ -30,6 +30,10 @@ chibi-tts (Apache-2.0): https://github.com/simulacra-inc/chibi-tts
   generated with irodori-cpu (Apache-2.0) / Irodori-TTS (MIT).
   `mirai` (copy version) was derived from its text-designed reference voice by voice copying.
 
+- The laugh, inhale and sigh sounds in `tokens/` were cut from reference clips of the
+  same text-designed voices generated with Irodori-TTS (MIT). They are not recordings
+  of, and do not imitate, any real person.
+
 These files are distributed under the Apache License, Version 2.0.
 See the `LICENSE` file in this repository for the full text.
 

@@ -51,6 +51,27 @@ https://cdn.jsdelivr.net/gh/uchinoko70/voice-park@v1.6.0/chibi-tts-sin-int4.gguf
 https://cdn.jsdelivr.net/gh/uchinoko70/voice-park@v1.6.0/chibi-tts-suzu-int4.gguf
 ```
 
+## 笑い・息の音 / Laugh and breath sounds
+
+`tokens/` には、声ごとの短い笑い・吸い込み・ため息の音が入っています（チャットの読み上げで、笑い文字や「はぁ」「ふぅ」の代わりに鳴らします）。
+
+The `tokens/` folder has short laugh, inhale and sigh sounds for each voice.
+
+- `tokens/<voice>-laugh-00.opus` 〜 `09.opus`: 笑い / laugh (10)
+- `tokens/<voice>-inhale-00.opus` 〜 `04.opus`: 吸い込み / inhale (5)
+- `tokens/<voice>-sigh-00.opus` 〜 `04.opus`: ため息 / sigh (5)
+- `token-manifest.json`: ファイル一覧・長さ・サイズ・SHA-256 / file list with duration, size and SHA-256
+- Voices: `yamato`, `mio`, `lowyoung`, `kai`, `shi`, `masaki`, `sae`, `fuuka`, `sin`, `mirai`
+  （`yamato` は笑いの音なし。`suzu` は未収録 / no laugh sounds for `yamato`; `suzu` is not included）
+- Format: Ogg Opus, mono, 24 kHz（190 files, about 0.4 MB in total）
+- 声のモデルと同じく、文章から設計した声で作ったもので、実在の人の録音・模倣ではありません。
+  Made from the same text-designed reference voices (Irodori-TTS, MIT); not recordings of any real person.
+
+```
+https://cdn.jsdelivr.net/gh/uchinoko70/voice-park@v1.8.0/token-manifest.json
+https://cdn.jsdelivr.net/gh/uchinoko70/voice-park@v1.8.0/tokens/mio-laugh-00.opus
+```
+
 ## ライセンス表示 / License notice
 
 使う場合は、アプリのライセンス表示欄など、利用者が見られる場所に次の表記を入れてください。そのままコピペで大丈夫です。

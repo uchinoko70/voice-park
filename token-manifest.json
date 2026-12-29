@@ -1,0 +1,1228 @@
+{
+ "version": 1,
+ "format": "Ogg Opus, mono, 24 kHz",
+ "voices": {
+  "yamato": {
+   "laugh": [],
+   "inhale": [
+    {
+     "file": "tokens/yamato-inhale-00.opus",
+     "durationMs": 330,
+     "bytes": 1129,
+     "sha256": "ccb2610fd1780d1c94fc7dd3fb76460bc4b3c59edc345ac55d33e3a0c43dd070"
+    },
+    {
+     "file": "tokens/yamato-inhale-01.opus",
+     "durationMs": 300,
+     "bytes": 1111,
+     "sha256": "aa00188e17f13cded3ce98cda31cb6070d94cc384d494fe72378d22b596ee796"
+    },
+    {
+     "file": "tokens/yamato-inhale-02.opus",
+     "durationMs": 470,
+     "bytes": 1665,
+     "sha256": "bb87ca544231defc0e621cd051deacf01eee23c9c64136c6838de58218fd0723"
+    },
+    {
+     "file": "tokens/yamato-inhale-03.opus",
+     "durationMs": 370,
+     "bytes": 1412,
+     "sha256": "b01f4d1756b1b228c02ba00d356e3f9031e952725380ac193e69b25f00874bf9"
+    },
+    {
+     "file": "tokens/yamato-inhale-04.opus",
+     "durationMs": 470,
+     "bytes": 1705,
+     "sha256": "5df61b28e93f51e1bedbeae0b9a9d99a545edbaa2690da4901613bdcc18de388"
+    }
+   ],
+   "sigh": [
+    {
+     "file": "tokens/yamato-sigh-00.opus",
+     "durationMs": 640,
+     "bytes": 2244,
+     "sha256": "d8e6229849d0664ad30cf77011905ea1ba0a4edf2cb241063f82d16105382ee7"
+    },
+    {
+     "file": "tokens/yamato-sigh-01.opus",
+     "durationMs": 620,
+     "bytes": 2072,
+     "sha256": "d885ee3abb196b9f201eb87e9d83568a17e9dbd9404b57107f413e5ca29fb5f4"
+    },
+    {
+     "file": "tokens/yamato-sigh-02.opus",
+     "durationMs": 570,
+     "bytes": 2064,
+     "sha256": "a8fa7d7af60d690928074388b56e9d749486ec1a3a76c8c094ba17f47712065d"
+    },
+    {
+     "file": "tokens/yamato-sigh-03.opus",
+     "durationMs": 540,
+     "bytes": 1984,
+     "sha256": "6221e284eda8845742a0631cfc16a937df69e1a860d892190066d5d82bbab583"
+    },
+    {
+     "file": "tokens/yamato-sigh-04.opus",
+     "durationMs": 650,
+     "bytes": 2271,
+     "sha256": "f4dbd06ef71f4a6377cd4a4daa35463f3a0989b797fba0870e380ce7865ece34"
+    }
+   ],
+   "laughFallback": "none (use synthesized laugh)"
+  },
+  "mio": {
+   "laugh": [
+    {
+     "file": "tokens/mio-laugh-00.opus",
+     "durationMs": 710,
+     "bytes": 2422,
+     "sha256": "8c7a5350ca45fe7fa827282a02df049a08f7068b735eaaaab3ba878060b673bb"
+    },
+    {
+     "file": "tokens/mio-laugh-01.opus",
+     "durationMs": 730,
+     "bytes": 2519,
+     "sha256": "479b8dcf295ed5eb0e6fbbb79a224519080ff6eb8d75251f3069932d2303e129"
+    },
+    {
+     "file": "tokens/mio-laugh-02.opus",
+     "durationMs": 700,
+     "bytes": 2381,
+     "sha256": "e724b5a87a0ca80c8668cd1346646da623d7647b64069fce8467bef412692dea"
+    },
+    {
+     "file": "tokens/mio-laugh-03.opus",
+     "durationMs": 640,
+     "bytes": 2555,
+     "sha256": "2f1e9ef14cd901208f4a70a5c63c113466af805cb11cc12d42a0570793c09700"
+    },
+    {
+     "file": "tokens/mio-laugh-04.opus",
+     "durationMs": 790,
+     "bytes": 3180,
+     "sha256": "682a1b12832782c7c72c1930efda1e364cb9e81f8cd030e245c5007219179410"
+    },
+    {
+     "file": "tokens/mio-laugh-05.opus",
+     "durationMs": 870,
+     "bytes": 2907,
+     "sha256": "7f96983ebf04a3b3672543a1e200c7eda2d26eeaf59fb43d5587e0cb39c19b5e"
+    },
+    {
+     "file": "tokens/mio-laugh-06.opus",
+     "durationMs": 640,
+     "bytes": 2236,
+     "sha256": "9b8906b0f81392aa8331e72b41aafcdf05efeba116de56147b4d594a9b93b125"
+    },
+    {
+     "file": "tokens/mio-laugh-07.opus",
+     "durationMs": 780,
+     "bytes": 2732,
+     "sha256": "769bc128a034e3b6e240542d529e878350ed1bce2b9aa9ff885cec55d5af82fa"
+    },
+    {
+     "file": "tokens/mio-laugh-08.opus",
+     "durationMs": 660,
+     "bytes": 2303,
+     "sha256": "5b9dbca376cdef0d67437fd8d27560ab57493e4ef3a7c0485243fd5ebb9dfb3a"
+    },
+    {
+     "file": "tokens/mio-laugh-09.opus",
+     "durationMs": 660,
+     "bytes": 2340,
+     "sha256": "1d8698b9c51eb916308469bd2f5027c02f86d1849911c13f0a8507744401b295"
+    }
+   ],
+   "inhale": [
+    {
+     "file": "tokens/mio-inhale-00.opus",
+     "durationMs": 430,
+     "bytes": 1557,
+     "sha256": "916cc26f411797b1b58301f14cd3b08afc6b1e314f0c453e3cf8b18f913270dd"
+    },
+    {
+     "file": "tokens/mio-inhale-01.opus",
+     "durationMs": 390,
+     "bytes": 1399,
+     "sha256": "f33263ce78758eb7a1ad884e498c8c04691ef185e58503a0d874c0fb5a6935ee"
+    },
+    {
+     "file": "tokens/mio-inhale-02.opus",
+     "durationMs": 370,
+     "bytes": 1339,
+     "sha256": "24bafff7da2db2e5dd2646a3584214e07efced926b5d2486a515372808c2917f"
+    },
+    {
+     "file": "tokens/mio-inhale-03.opus",
+     "durationMs": 470,
+     "bytes": 1693,
+     "sha256": "bc97ce76a57ef21b5418e34ff9fe25b87675a86c48b4d280a8b099885de3d312"
+    },
+    {
+     "file": "tokens/mio-inhale-04.opus",
+     "durationMs": 330,
+     "bytes": 1165,
+     "sha256": "533d3043edf945057e5626a8269831f43514776a728bbbec6e345964c99352f3"
+    }
+   ],
+   "sigh": [
+    {
+     "file": "tokens/mio-sigh-00.opus",
+     "durationMs": 710,
+     "bytes": 2397,
+     "sha256": "bf0cd878c7ade2a98b5b3ceadd3b8b38b34638f7c9681656293d3e31b213717d"
+    },
+    {
+     "file": "tokens/mio-sigh-01.opus",
+     "durationMs": 730,
+     "bytes": 2460,
+     "sha256": "6966e8008a6808f900148082ea3595e04c1ee6596c574d97c9d734d2066f86b4"
+    },
+    {
+     "file": "tokens/mio-sigh-02.opus",
+     "durationMs": 690,
+     "bytes": 2298,
+     "sha256": "a6b8cdf6c8963f9f9d25a6b4345107ceba6656a51d241da0f1fb8eb3a71b0a88"
+    },
+    {
+     "file": "tokens/mio-sigh-03.opus",
+     "durationMs": 830,
+     "bytes": 2763,
+     "sha256": "66a5628ef2d4fba8fde79cf3f4f137eab5d7a7f084a0ca18a548d848ce75a867"
+    },
+    {
+     "file": "tokens/mio-sigh-04.opus",
+     "durationMs": 850,
+     "bytes": 2806,
+     "sha256": "689ddf62e68b71f8b23b4bd845cd15f9ca1cbc9c60afbcd274b63228d34652d9"
+    }
+   ]
+  },
+  "lowyoung": {
+   "laugh": [
+    {
+     "file": "tokens/lowyoung-laugh-00.opus",
+     "durationMs": 930,
+     "bytes": 3185,
+     "sha256": "3ecd77ab2d536b984765e85e90eb5ecc72364fcb321c4b9d7a1dcbf548c39ec9"
+    },
+    {
+     "file": "tokens/lowyoung-laugh-01.opus",
+     "durationMs": 870,
+     "bytes": 2878,
+     "sha256": "bbf7294405a66333338b813d0e2f32219c20bc7010e7f96622adc0ee3f6d464d"
+    },
+    {
+     "file": "tokens/lowyoung-laugh-02.opus",
+     "durationMs": 640,
+     "bytes": 1975,
+     "sha256": "aca9de96b61188953cc477368434e2bed4ae75e2060e94521bba94a1c251b232"
+    },
+    {
+     "file": "tokens/lowyoung-laugh-03.opus",
+     "durationMs": 760,
+     "bytes": 2746,
+     "sha256": "6aa0d9e331b10fd8c8d5736634f31457e1ecefc2cb621a745154b51fd829b1b1"
+    },
+    {
+     "file": "tokens/lowyoung-laugh-04.opus",
+     "durationMs": 540,
+     "bytes": 2028,
+     "sha256": "6633dfdf1f2a48e0230ffe6a2f0eddb61ed81970dcefdf2401e08742282ee63b"
+    },
+    {
+     "file": "tokens/lowyoung-laugh-05.opus",
+     "durationMs": 580,
+     "bytes": 2225,
+     "sha256": "1d6b9011f6e0208d9e96f9a1dda7d0c08557e48b7599cc81aa5dc068598287d7"
+    },
+    {
+     "file": "tokens/lowyoung-laugh-06.opus",
+     "durationMs": 600,
+     "bytes": 2067,
+     "sha256": "3eb84cae6af69ba1e9c6662ea821bbba9435f932edb5e446c5087d1c8f01e236"
+    },
+    {
+     "file": "tokens/lowyoung-laugh-07.opus",
+     "durationMs": 620,
+     "bytes": 2014,
+     "sha256": "65cd0c7f38700a65ed78202ad635765c8097893c656b2db66ed02d2488308691"
+    },
+    {
+     "file": "tokens/lowyoung-laugh-08.opus",
+     "durationMs": 610,
+     "bytes": 2209,
+     "sha256": "dd8198080a3982d728265697b696cd936b5eb79117ac5b12970d3dcec749c794"
+    },
+    {
+     "file": "tokens/lowyoung-laugh-09.opus",
+     "durationMs": 650,
+     "bytes": 2105,
+     "sha256": "55c0b34d70570d5fb45d6b67179dff9ce062e05280b5e95327db00025ca32307"
+    }
+   ],
+   "inhale": [
+    {
+     "file": "tokens/lowyoung-inhale-00.opus",
+     "durationMs": 410,
+     "bytes": 1421,
+     "sha256": "5fe98f170938a0f90e1b88b6bb9212b2a76ec03cdbd075390fe44bafedbe0f35"
+    },
+    {
+     "file": "tokens/lowyoung-inhale-01.opus",
+     "durationMs": 390,
+     "bytes": 1412,
+     "sha256": "60aa1f3e8bdff643835b9d0642e9493f5c0f13c6ae17d950ef6d121f9ace33d2"
+    },
+    {
+     "file": "tokens/lowyoung-inhale-02.opus",
+     "durationMs": 360,
+     "bytes": 1274,
+     "sha256": "b43a4ce397af1c0926b89f75c35c443069d4962a87bc6d501dadffdf0d1ec2c1"
+    },
+    {
+     "file": "tokens/lowyoung-inhale-03.opus",
+     "durationMs": 340,
+     "bytes": 1320,
+     "sha256": "3706cb99c54b016441eace1c0da57c33d1770a9608e87e1e63f1fc7c7a27055a"
+    },
+    {
+     "file": "tokens/lowyoung-inhale-04.opus",
+     "durationMs": 310,
+     "bytes": 1085,
+     "sha256": "4c8f38e4348c1e7cb0f46a6bf0b55d0163dffe69e156799ce7235ac177f80c6c"
+    }
+   ],
+   "sigh": [
+    {
+     "file": "tokens/lowyoung-sigh-00.opus",
+     "durationMs": 660,
+     "bytes": 2233,
+     "sha256": "d7184c210b6fb9c6a175fb2a6ec7d6ea585f8da002918d382009923dd24484fa"
+    },
+    {
+     "file": "tokens/lowyoung-sigh-01.opus",
+     "durationMs": 750,
+     "bytes": 2750,
+     "sha256": "95d43652d87e7ebeab0127787f4b04d0dc3cd911c5661c0efe453458d7ac680f"
+    },
+    {
+     "file": "tokens/lowyoung-sigh-02.opus",
+     "durationMs": 640,
+     "bytes": 2101,
+     "sha256": "bf0f9a73ced928798a599dfd749fe3465e156ec695f9c9b1aeefb2cbb2c30d0f"
+    },
+    {
+     "file": "tokens/lowyoung-sigh-03.opus",
+     "durationMs": 770,
+     "bytes": 2823,
+     "sha256": "71b96808e237393590a449e9cdd42766edac254baecbc71846736f1a3047115f"
+    },
+    {
+     "file": "tokens/lowyoung-sigh-04.opus",
+     "durationMs": 610,
+     "bytes": 2175,
+     "sha256": "70f30b959b3f34bf95a212c7653a5b5d2a425bdaba1d955342274eff5e7f9238"
+    }
+   ]
+  },
+  "kai": {
+   "laugh": [
+    {
+     "file": "tokens/kai-laugh-00.opus",
+     "durationMs": 840,
+     "bytes": 2694,
+     "sha256": "56b3bdf0cd5277f94fd4a63ac8e9725bbc2e8ded8bbe3760cbf70754f6c7c19d"
+    },
+    {
+     "file": "tokens/kai-laugh-01.opus",
+     "durationMs": 770,
+     "bytes": 2580,
+     "sha256": "ee8b65a08fe44df18e968112db73f56addffe3d967096266cbc0009251760c7d"
+    },
+    {
+     "file": "tokens/kai-laugh-02.opus",
+     "durationMs": 660,
+     "bytes": 2523,
+     "sha256": "0ebf43e70780158a538de91c4d6baf10a889577aa2aac24dc1472ef379e9dd22"
+    },
+    {
+     "file": "tokens/kai-laugh-03.opus",
+     "durationMs": 690,
+     "bytes": 2522,
+     "sha256": "04e1986c7ebcd444c7fd02037206b6e432987d1d966bc44bd2e0bf87ba573b79"
+    },
+    {
+     "file": "tokens/kai-laugh-04.opus",
+     "durationMs": 760,
+     "bytes": 2599,
+     "sha256": "492c35088cf3cfa4ad91d2a26e9db275ca47c73f857a5a2e745333bb726d2131"
+    },
+    {
+     "file": "tokens/kai-laugh-05.opus",
+     "durationMs": 630,
+     "bytes": 2409,
+     "sha256": "e48f149014fd2338c1506a1450f2be5ad6bc95fdd424fe0218b30c1843f8a823"
+    },
+    {
+     "file": "tokens/kai-laugh-06.opus",
+     "durationMs": 790,
+     "bytes": 3037,
+     "sha256": "5104fcd9d07256d1057e3b51311f535ff0970cebf84c57f849a140aedcb8e90a"
+    },
+    {
+     "file": "tokens/kai-laugh-07.opus",
+     "durationMs": 540,
+     "bytes": 1782,
+     "sha256": "4e63e8557bb7d2832d6a1b9b7411ccee4b85d6129b3203d87c85b7034d870fe3"
+    },
+    {
+     "file": "tokens/kai-laugh-08.opus",
+     "durationMs": 490,
+     "bytes": 1639,
+     "sha256": "300d9292fe74242d8a0eb7728b7a4fe8f351a98e73fb6e375bf4894bd0ff1007"
+    },
+    {
+     "file": "tokens/kai-laugh-09.opus",
+     "durationMs": 790,
+     "bytes": 2534,
+     "sha256": "8cffe8842521b8c1816aac92d4ef7956c70909946bdf9b3c25f158fc0d669f54"
+    }
+   ],
+   "inhale": [
+    {
+     "file": "tokens/kai-inhale-00.opus",
+     "durationMs": 350,
+     "bytes": 1184,
+     "sha256": "13b2bcc8a4cc8f5556e7fbe607a321b1d09285fbae424220cb676665b2fecbc4"
+    },
+    {
+     "file": "tokens/kai-inhale-01.opus",
+     "durationMs": 470,
+     "bytes": 1711,
+     "sha256": "2b4fa793d156a56c22574aff77003c47111cbf077ebdf5f42d4c7d65854670e3"
+    },
+    {
+     "file": "tokens/kai-inhale-02.opus",
+     "durationMs": 330,
+     "bytes": 1068,
+     "sha256": "80fb70f28cd59b4a761f76a53f9e442e47afad4e26dc3a9e6c39fa8c8ce32d90"
+    },
+    {
+     "file": "tokens/kai-inhale-03.opus",
+     "durationMs": 310,
+     "bytes": 1218,
+     "sha256": "452a6acba182b044ab89521e7623d689837bb860fd5ae34dd974fce20b9f14bb"
+    },
+    {
+     "file": "tokens/kai-inhale-04.opus",
+     "durationMs": 280,
+     "bytes": 1003,
+     "sha256": "04dd8e07b78bcf9ce75d5e00fe04d6e3674ebfe966569d5eae79855fc837b650"
+    }
+   ],
+   "sigh": [
+    {
+     "file": "tokens/kai-sigh-00.opus",
+     "durationMs": 700,
+     "bytes": 2309,
+     "sha256": "21a61730c41cd4fd85401abba8cbb1e93c0d2b186f38c278dfd59e48d3530620"
+    },
+    {
+     "file": "tokens/kai-sigh-01.opus",
+     "durationMs": 610,
+     "bytes": 2204,
+     "sha256": "1354e2be21c6d03df21a0d97da1ba34bb1c0a16d594425eca66e3ecb0d40f83e"
+    },
+    {
+     "file": "tokens/kai-sigh-02.opus",
+     "durationMs": 860,
+     "bytes": 2868,
+     "sha256": "40a897cf8a7d7490941d145f24c0634e0a8f969897bddd8a79cdb204ea715ad6"
+    },
+    {
+     "file": "tokens/kai-sigh-03.opus",
+     "durationMs": 510,
+     "bytes": 1774,
+     "sha256": "72e6e1a8bc981fefb0097e60a52083b3243961d3549ae23a886666a291c07d57"
+    },
+    {
+     "file": "tokens/kai-sigh-04.opus",
+     "durationMs": 900,
+     "bytes": 3031,
+     "sha256": "78f03a055ae79a53c65be1595e37a92d3edf80c9b27d31ec0bdfcd6960f0a402"
+    }
+   ]
+  },
+  "shi": {
+   "laugh": [
+    {
+     "file": "tokens/shi-laugh-00.opus",
+     "durationMs": 600,
+     "bytes": 2208,
+     "sha256": "8c3e2fe67be34618320d2990dad2a55247be867275bf39842331cbc4474eabc8"
+    },
+    {
+     "file": "tokens/shi-laugh-01.opus",
+     "durationMs": 590,
+     "bytes": 2029,
+     "sha256": "66e408f5ddf21566e6fad67ea1b20346441ae9bc5b246fad4303a1e1a32bf5a1"
+    },
+    {
+     "file": "tokens/shi-laugh-02.opus",
+     "durationMs": 720,
+     "bytes": 2404,
+     "sha256": "a25499ec465898eb08b2656b92b848ca6224b7472bf2002619fb5306a53f20d0"
+    },
+    {
+     "file": "tokens/shi-laugh-03.opus",
+     "durationMs": 730,
+     "bytes": 2489,
+     "sha256": "c5863296561b62db59e73637365aff9a3d88ac98796820afc9d9ec1d2b32bcb8"
+    },
+    {
+     "file": "tokens/shi-laugh-04.opus",
+     "durationMs": 850,
+     "bytes": 2868,
+     "sha256": "c1d190ed67f05ba48f40a637ac4666b97a5163e865123c9a3503b33dd089b2ab"
+    },
+    {
+     "file": "tokens/shi-laugh-05.opus",
+     "durationMs": 580,
+     "bytes": 1986,
+     "sha256": "121b1aa8f258b4239ebb01bcd1282d4da9f3a7c825f72433dbced6b6528d53a8"
+    },
+    {
+     "file": "tokens/shi-laugh-06.opus",
+     "durationMs": 450,
+     "bytes": 1654,
+     "sha256": "794bc80715b368aaad21f7844d62918757fc9eefdb578b414e44415a573c22ad"
+    },
+    {
+     "file": "tokens/shi-laugh-07.opus",
+     "durationMs": 800,
+     "bytes": 2804,
+     "sha256": "b0d9b119797cc02200bf2e94277bbc215da12983bfd6162e45108618c255861e"
+    },
+    {
+     "file": "tokens/shi-laugh-08.opus",
+     "durationMs": 880,
+     "bytes": 3080,
+     "sha256": "7a81743ef8daaa49730b3cf3c1d0ae2702ee00eb020f8783b8345d47c1f8547b"
+    },
+    {
+     "file": "tokens/shi-laugh-09.opus",
+     "durationMs": 940,
+     "bytes": 3179,
+     "sha256": "1ade79a0ea7db64aa7e72eba8f509a31f7618f020deccfa4e1f9dfcd89ca85e0"
+    }
+   ],
+   "inhale": [
+    {
+     "file": "tokens/shi-inhale-00.opus",
+     "durationMs": 400,
+     "bytes": 1435,
+     "sha256": "a62e9808a5ae3f324eac6ec7f1b319af7705e142ddf2bb593550df60df02b219"
+    },
+    {
+     "file": "tokens/shi-inhale-01.opus",
+     "durationMs": 430,
+     "bytes": 1567,
+     "sha256": "31d796b417b3f4b5c10fcc527bd935e8b9cf7fa81df34fb8ed62a2c0fcac4cb9"
+    },
+    {
+     "file": "tokens/shi-inhale-02.opus",
+     "durationMs": 360,
+     "bytes": 1411,
+     "sha256": "835889d41fc745c0387d11e644068a4aca26167ff765068e1054942916f4b6a3"
+    },
+    {
+     "file": "tokens/shi-inhale-03.opus",
+     "durationMs": 450,
+     "bytes": 1632,
+     "sha256": "87edb121717bca0083a4918c1eabf79b0e1a953e8b3bd1383558ab5835f55768"
+    },
+    {
+     "file": "tokens/shi-inhale-04.opus",
+     "durationMs": 330,
+     "bytes": 1300,
+     "sha256": "1a0ab7feab1f5395c25075ce3a05cc3d107313fdec5c776e9eac2cb4b3711fe4"
+    }
+   ],
+   "sigh": [
+    {
+     "file": "tokens/shi-sigh-00.opus",
+     "durationMs": 690,
+     "bytes": 2395,
+     "sha256": "1fe53047c904293230fa55fa66b38aec5c6fbdc6934e5cbb6059515b97dd5fe1"
+    },
+    {
+     "file": "tokens/shi-sigh-01.opus",
+     "durationMs": 660,
+     "bytes": 2393,
+     "sha256": "47076c6ce261b0da4b65c49453511d50ac673ffe7da74f9efc76b4a3ea8f20ff"
+    },
+    {
+     "file": "tokens/shi-sigh-02.opus",
+     "durationMs": 630,
+     "bytes": 2260,
+     "sha256": "a2e3d78657098b2b553d640f6181149ab929b27f55baa36519e18e0db0e02204"
+    },
+    {
+     "file": "tokens/shi-sigh-03.opus",
+     "durationMs": 780,
+     "bytes": 2778,
+     "sha256": "b1a8ee17322516589aaeb5cc8b00c66cce4378a0cd16d9261241a5de74c4dc8b"
+    },
+    {
+     "file": "tokens/shi-sigh-04.opus",
+     "durationMs": 580,
+     "bytes": 1971,
+     "sha256": "60fd627391397cc8fc612ba168a47c05ccc2c65b50222c14f3e9474636603c2f"
+    }
+   ]
+  },
+  "masaki": {
+   "laugh": [
+    {
+     "file": "tokens/masaki-laugh-00.opus",
+     "durationMs": 540,
+     "bytes": 1828,
+     "sha256": "e4b7288562c2799b00c21d3258371b0ebc7dd675f0ae0fd3c45a1781d6a099bd"
+    },
+    {
+     "file": "tokens/masaki-laugh-01.opus",
+     "durationMs": 670,
+     "bytes": 2199,
+     "sha256": "52cf5b1f36694da89cb74eaae03389a829f3869fca6744b010cdb5a84da0e398"
+    },
+    {
+     "file": "tokens/masaki-laugh-02.opus",
+     "durationMs": 750,
+     "bytes": 2528,
+     "sha256": "40dfea41d6d091adf671b6d638c476a1383973950044e3795b0464b1b99d8635"
+    },
+    {
+     "file": "tokens/masaki-laugh-03.opus",
+     "durationMs": 590,
+     "bytes": 1950,
+     "sha256": "9b81949e730462273a170bc0d6549661db494d7f7317ac483ca9c96ae5a4bde5"
+    },
+    {
+     "file": "tokens/masaki-laugh-04.opus",
+     "durationMs": 680,
+     "bytes": 2233,
+     "sha256": "193499150cd463e8550e4e027f528517481b54f93e5267b9735d6451e8458912"
+    },
+    {
+     "file": "tokens/masaki-laugh-05.opus",
+     "durationMs": 420,
+     "bytes": 1527,
+     "sha256": "9598370f8e6da71fe3b2ab934be56113be641434a484d5287c4989fec2dcc4da"
+    },
+    {
+     "file": "tokens/masaki-laugh-06.opus",
+     "durationMs": 610,
+     "bytes": 2054,
+     "sha256": "39ed23d31717657e6e19c16ed5e8deefd78c98c36b989ca3cca780f06dee21a6"
+    },
+    {
+     "file": "tokens/masaki-laugh-07.opus",
+     "durationMs": 640,
+     "bytes": 2101,
+     "sha256": "02512cd716ac87f47d78514d1a3af0bbea3d98d72cb89beb93c645eb698c41d7"
+    },
+    {
+     "file": "tokens/masaki-laugh-08.opus",
+     "durationMs": 730,
+     "bytes": 2359,
+     "sha256": "0ae9b4ceba31c96c60dae02713a2a8dc6e9b76170e6df3d382d147a0b4f2ef3f"
+    },
+    {
+     "file": "tokens/masaki-laugh-09.opus",
+     "durationMs": 400,
+     "bytes": 1398,
+     "sha256": "c303352c029f67820038960c05b32ea5024c96570de93d26c5a00d096d3ca654"
+    }
+   ],
+   "inhale": [
+    {
+     "file": "tokens/masaki-inhale-00.opus",
+     "durationMs": 400,
+     "bytes": 1508,
+     "sha256": "cfd52c7db3739ffc32c3bf80220c6dcdd3c93a81f792d5c3f380d1abe286f792"
+    },
+    {
+     "file": "tokens/masaki-inhale-01.opus",
+     "durationMs": 370,
+     "bytes": 1412,
+     "sha256": "b36a9a48ae7646e80855c58be021173f2d883a4ff5321e63a9fe9bc96c1c150d"
+    },
+    {
+     "file": "tokens/masaki-inhale-02.opus",
+     "durationMs": 440,
+     "bytes": 1535,
+     "sha256": "f5553e1ee50b57b835fa779efd2f0a117f984dc7428a234a994d9179429db311"
+    },
+    {
+     "file": "tokens/masaki-inhale-03.opus",
+     "durationMs": 350,
+     "bytes": 1337,
+     "sha256": "f9c011522335130df30f6c0a15c84097cb325ff32ed02c6a1cd5000b2b3ffaa3"
+    },
+    {
+     "file": "tokens/masaki-inhale-04.opus",
+     "durationMs": 460,
+     "bytes": 1651,
+     "sha256": "afac4b764d2dc5478fe6607b46468c11ef126bd28f67d596d8d6cbef17ec95c0"
+    }
+   ],
+   "sigh": [
+    {
+     "file": "tokens/masaki-sigh-00.opus",
+     "durationMs": 610,
+     "bytes": 2252,
+     "sha256": "ac4b05b53996c44f59d50aec2dc14966a1a0c7e2ff1406f199ac2347329c1711"
+    },
+    {
+     "file": "tokens/masaki-sigh-01.opus",
+     "durationMs": 810,
+     "bytes": 2796,
+     "sha256": "3a7f7bb55f22e976acae5d197f11090e172e62520b7319a9275dfa84b781c88d"
+    },
+    {
+     "file": "tokens/masaki-sigh-02.opus",
+     "durationMs": 830,
+     "bytes": 2819,
+     "sha256": "efd447c15ae312800dd5ffd2f94d85eb31bfecf0b9db5f456cc462ed466d0878"
+    },
+    {
+     "file": "tokens/masaki-sigh-03.opus",
+     "durationMs": 860,
+     "bytes": 2925,
+     "sha256": "4ec37e07ee204630db8121d1d52410079fc0944dfd13c302106ae62a11b9b3cb"
+    },
+    {
+     "file": "tokens/masaki-sigh-04.opus",
+     "durationMs": 880,
+     "bytes": 3080,
+     "sha256": "697861bdcdb91103b80aa3ba9d9889f62d9cb503cad2939d877b6b640dda0e9c"
+    }
+   ]
+  },
+  "sae": {
+   "laugh": [
+    {
+     "file": "tokens/sae-laugh-00.opus",
+     "durationMs": 780,
+     "bytes": 2550,
+     "sha256": "f71840161f9c13816abe846ce65192f7c29d1a08249fa3371b96248659579837"
+    },
+    {
+     "file": "tokens/sae-laugh-01.opus",
+     "durationMs": 570,
+     "bytes": 1958,
+     "sha256": "c75c3a6265bbc163e1f9ad7268fd9d15a19a61da0926ae5f9f405a54b0e20dca"
+    },
+    {
+     "file": "tokens/sae-laugh-02.opus",
+     "durationMs": 460,
+     "bytes": 1649,
+     "sha256": "25459a9c60c4c9e07b999849abdf516fd4f83fcc42d7bffc7c50c547c433fc20"
+    },
+    {
+     "file": "tokens/sae-laugh-03.opus",
+     "durationMs": 580,
+     "bytes": 1984,
+     "sha256": "7d7627576da6c3d54ae24dc0756e2f6e299decc109d1ff4a2e16a65344e1e284"
+    },
+    {
+     "file": "tokens/sae-laugh-04.opus",
+     "durationMs": 520,
+     "bytes": 1871,
+     "sha256": "8819667d37078d2a1f50eb8f21e50b0b66f63e29d62702f6ab0260740b24b8d9"
+    },
+    {
+     "file": "tokens/sae-laugh-05.opus",
+     "durationMs": 380,
+     "bytes": 1411,
+     "sha256": "c1efa4957ee2b265902e2465000886a903f1be2defd55bc364546b3e9dbf8d61"
+    },
+    {
+     "file": "tokens/sae-laugh-06.opus",
+     "durationMs": 360,
+     "bytes": 1362,
+     "sha256": "a8dd6583e1b1f907e22a57472244c58f986dd7c45fac35f655029e19e394a05e"
+    },
+    {
+     "file": "tokens/sae-laugh-07.opus",
+     "durationMs": 330,
+     "bytes": 1201,
+     "sha256": "15434eb9cb84bb8e13484f36ea9a519c0024ed221247ea7f5ff2131c893dd35e"
+    },
+    {
+     "file": "tokens/sae-laugh-08.opus",
+     "durationMs": 610,
+     "bytes": 2081,
+     "sha256": "57ddfad87e5bb39732e7b45da7af37e63a181d2b99084eb2cdf9bf85009a5e45"
+    },
+    {
+     "file": "tokens/sae-laugh-09.opus",
+     "durationMs": 420,
+     "bytes": 1483,
+     "sha256": "7f5c086a653fadb7c564163b55edb47f0c5205efc1d04e9f0c6dfa483d598842"
+    }
+   ],
+   "inhale": [
+    {
+     "file": "tokens/sae-inhale-00.opus",
+     "durationMs": 400,
+     "bytes": 1371,
+     "sha256": "936c8d3961448795d75ae02c1987947d0950a57cbd099523fcfb72367d8f2764"
+    },
+    {
+     "file": "tokens/sae-inhale-01.opus",
+     "durationMs": 460,
+     "bytes": 1610,
+     "sha256": "3419bd98e3882e62a9c2af8106a447aa59650c8e4005f0981b28436b96f23416"
+    },
+    {
+     "file": "tokens/sae-inhale-02.opus",
+     "durationMs": 330,
+     "bytes": 1175,
+     "sha256": "861f96ed0e832424a4b0c50149e4e2dd73e5ac894d947ded735ce89d4799d3e6"
+    },
+    {
+     "file": "tokens/sae-inhale-03.opus",
+     "durationMs": 440,
+     "bytes": 1564,
+     "sha256": "65b620a3a63d2134ebb71011f4a0876b605e42d05665e0b86136a1200ab5a556"
+    },
+    {
+     "file": "tokens/sae-inhale-04.opus",
+     "durationMs": 300,
+     "bytes": 1077,
+     "sha256": "539c9ff530a866320f9d7c0337aeabb2b701e665b7f509f720b2ca7fc1166d8d"
+    }
+   ],
+   "sigh": [
+    {
+     "file": "tokens/sae-sigh-00.opus",
+     "durationMs": 710,
+     "bytes": 2428,
+     "sha256": "07f0a77a1c54e089a8d41f15bc756cdf93dbe702f3d349f65d1b259eadbc9c56"
+    },
+    {
+     "file": "tokens/sae-sigh-01.opus",
+     "durationMs": 630,
+     "bytes": 2216,
+     "sha256": "4988a50948d4a41cae984752e433ec85d8af8d07ec04b9ea7a913792ce91910c"
+    },
+    {
+     "file": "tokens/sae-sigh-02.opus",
+     "durationMs": 770,
+     "bytes": 2638,
+     "sha256": "846f4db57d789c4e1e45f0a49e2d8ee214d5ea997634a758879cb090f6ec880a"
+    },
+    {
+     "file": "tokens/sae-sigh-03.opus",
+     "durationMs": 810,
+     "bytes": 2771,
+     "sha256": "11e047ec528a6bf16be9859f21150b73d55ba161d8e3f8d77d44ff360a51faf5"
+    },
+    {
+     "file": "tokens/sae-sigh-04.opus",
+     "durationMs": 590,
+     "bytes": 1888,
+     "sha256": "1f9751b63da2082f83dad00c245ef5972102f01b295bb0d19c5d4c6e91e972a4"
+    }
+   ]
+  },
+  "fuuka": {
+   "laugh": [
+    {
+     "file": "tokens/fuuka-laugh-00.opus",
+     "durationMs": 680,
+     "bytes": 2264,
+     "sha256": "e63ad6c4c0952e99274afe75c90ded3e17e4f60ecdc620b34f16acb8a457faa3"
+    },
+    {
+     "file": "tokens/fuuka-laugh-01.opus",
+     "durationMs": 750,
+     "bytes": 2467,
+     "sha256": "d820dde8a99aaebc9e799e7843f745eaac67975087c5c14660a8cc24605f4826"
+    },
+    {
+     "file": "tokens/fuuka-laugh-02.opus",
+     "durationMs": 560,
+     "bytes": 1865,
+     "sha256": "d0b3babca34af49b94937da2d4492e5d4d0ab36a0e60c68dbd8c6ee111e67687"
+    },
+    {
+     "file": "tokens/fuuka-laugh-03.opus",
+     "durationMs": 690,
+     "bytes": 2302,
+     "sha256": "941ed8deab4262c7b19e7e226da6fae4796d8a009d6fddfbd5b5c0aae4a587a3"
+    },
+    {
+     "file": "tokens/fuuka-laugh-04.opus",
+     "durationMs": 680,
+     "bytes": 2221,
+     "sha256": "2e0767527e7b398053b5675576268ac7e1c6070b785fb60fa52e38ec54616a25"
+    },
+    {
+     "file": "tokens/fuuka-laugh-05.opus",
+     "durationMs": 650,
+     "bytes": 2124,
+     "sha256": "f604d68903ae20a05b89ff53d5315234b8a81a9efed372516f54157c4b961ea0"
+    },
+    {
+     "file": "tokens/fuuka-laugh-06.opus",
+     "durationMs": 790,
+     "bytes": 2537,
+     "sha256": "8335c91c71589dd798fb6e4275e2a68b7e5344f883e61f9645690b0e0574e2d0"
+    },
+    {
+     "file": "tokens/fuuka-laugh-07.opus",
+     "durationMs": 780,
+     "bytes": 2537,
+     "sha256": "d280c68dae7d350bed0424badd58b7a0eb041d4348b492c627e4a1d541048f45"
+    },
+    {
+     "file": "tokens/fuuka-laugh-08.opus",
+     "durationMs": 770,
+     "bytes": 2493,
+     "sha256": "4f8e9cea7dd79ebeba6cd1175e3c5c79eadc629c5fcd5a3328005296bb5e2742"
+    },
+    {
+     "file": "tokens/fuuka-laugh-09.opus",
+     "durationMs": 490,
+     "bytes": 1672,
+     "sha256": "2c3abdeceaca70b5dbcccc6a8e6abdc3c43bce53ba158e5a2a6acfcb254d0a97"
+    }
+   ],
+   "inhale": [
+    {
+     "file": "tokens/fuuka-inhale-00.opus",
+     "durationMs": 370,
+     "bytes": 1372,
+     "sha256": "f69905814f64f7ac844e3321062cfccba0a0113c444efbeca75315c4f4798f1d"
+    },
+    {
+     "file": "tokens/fuuka-inhale-01.opus",
+     "durationMs": 350,
+     "bytes": 1318,
+     "sha256": "4da19867a81287038567d0ef49c2575e572466a73e12d1b57fe4c9bf29bd1f90"
+    },
+    {
+     "file": "tokens/fuuka-inhale-02.opus",
+     "durationMs": 320,
+     "bytes": 1191,
+     "sha256": "9516f65f96ba281d20bb9d11080a8789daebf417662e8d3f5ae80932607ac53e"
+    },
+    {
+     "file": "tokens/fuuka-inhale-03.opus",
+     "durationMs": 500,
+     "bytes": 1832,
+     "sha256": "080b4caad91aecfa94e049b2a3b35e80860fbbe9bddab3689e01e986830f3352"
+    },
+    {
+     "file": "tokens/fuuka-inhale-04.opus",
+     "durationMs": 290,
+     "bytes": 1096,
+     "sha256": "16048177aec4d0dc5423bde06bca48b21f605fc7a5149f28ad44b3fe99e1c0c5"
+    }
+   ],
+   "sigh": [
+    {
+     "file": "tokens/fuuka-sigh-00.opus",
+     "durationMs": 640,
+     "bytes": 2250,
+     "sha256": "543fcb7e79bdbbef0e76a276abe5be2dc6870d8828a24cdab0bb0b6f3da2f7b0"
+    },
+    {
+     "file": "tokens/fuuka-sigh-01.opus",
+     "durationMs": 770,
+     "bytes": 2537,
+     "sha256": "82abaa6a781abdc73c01c9439866fac7f0a266f3d2e22e8409b55bcdef8beb0b"
+    },
+    {
+     "file": "tokens/fuuka-sigh-02.opus",
+     "durationMs": 580,
+     "bytes": 2026,
+     "sha256": "fcce62a61863d3909b7cdec0332a4c465ded476c8654dbb147fb617002a7da3d"
+    },
+    {
+     "file": "tokens/fuuka-sigh-03.opus",
+     "durationMs": 950,
+     "bytes": 3214,
+     "sha256": "429faba8200d253b0887350c95d24186790290ed0df8ff79b2cbc48684cea11f"
+    },
+    {
+     "file": "tokens/fuuka-sigh-04.opus",
+     "durationMs": 420,
+     "bytes": 1528,
+     "sha256": "cd8828ac75b3ff58ca2757fcf136122b1bc2504a81584f8f65ff625f04ee1f8a"
+    }
+   ]
+  },
+  "sin": {
+   "laugh": [
+    {
+     "file": "tokens/sin-laugh-00.opus",
+     "durationMs": 650,
+     "bytes": 2084,
+     "sha256": "d1d53c21d8ed0661786b282e1f4992b0b3ad6fe2280975cfcde903be9585186c"
+    },
+    {
+     "file": "tokens/sin-laugh-01.opus",
+     "durationMs": 720,
+     "bytes": 2743,
+     "sha256": "0096d02888be9e37668e4f45ee40a57c2457a34d8a6bf0c5851c132d7368dd20"
+    },
+    {
+     "file": "tokens/sin-laugh-02.opus",
+     "durationMs": 660,
+     "bytes": 2629,
+     "sha256": "90ec1a1c988b52b0d2b470f0635ddf10941a7ae7a30322ee8ac40fb9551eee72"
+    },
+    {
+     "file": "tokens/sin-laugh-03.opus",
+     "durationMs": 590,
+     "bytes": 1917,
+     "sha256": "551a59f210fb822b318f87d42dfeca487caf2e97e8c3550ac4452880a62a4c5e"
+    },
+    {
+     "file": "tokens/sin-laugh-04.opus",
+     "durationMs": 690,
+     "bytes": 2357,
+     "sha256": "956732f0954e1cb5924a78b846adc31eb0b79120fa1e3bd4050030bd1387d981"
+    },
+    {
+     "file": "tokens/sin-laugh-05.opus",
+     "durationMs": 750,
+     "bytes": 2376,
+     "sha256": "3ee73ebad1fdf89e2d54766f0a354f0ac7e42dacece358ba30b5fc57333a4bb1"
+    },
+    {
+     "file": "tokens/sin-laugh-06.opus",
+     "durationMs": 620,
+     "bytes": 2189,
+     "sha256": "e72b56bb8d4024366827c8b219ab8e4191c78e74ab41df9229d7329189c52ec8"
+    },
+    {
+     "file": "tokens/sin-laugh-07.opus",
+     "durationMs": 510,
+     "bytes": 1743,
+     "sha256": "87fa6ebd807d798453eb011f8379417de8614b99c2a47ec9b838131baec34d7a"
+    },
+    {
+     "file": "tokens/sin-laugh-08.opus",
+     "durationMs": 500,
+     "bytes": 1987,
+     "sha256": "63947864d7785ae8658bfa90d68d57238c733919036569d129f0f5ca3227c27d"
+    },
+    {
+     "file": "tokens/sin-laugh-09.opus",
+     "durationMs": 510,
+     "bytes": 1778,
+     "sha256": "130ad8866e881fd6a0132843bd056cd5882e7cdadfb65c51bb6f9b1afca33ee8"
+    }
+   ],
+   "inhale": [
+    {
+     "file": "tokens/sin-inhale-00.opus",
+     "durationMs": 410,
+     "bytes": 1490,
+     "sha256": "666edcf371ce0033b6ad9562d35b4d13153dc21462706d6c238f9dd6cc91ed50"
+    },
+    {
+     "file": "tokens/sin-inhale-01.opus",
+     "durationMs": 300,
+     "bytes": 1068,
+     "sha256": "cb0d06b12ca48aec5b929c28ba09b5d97396edc9ae242f19792a5a7b9703c291"
+    },
+    {
+     "file": "tokens/sin-inhale-02.opus",
+     "durationMs": 330,
+     "bytes": 1261,
+     "sha256": "deff17905c51f83c246d47164f3f5bec10f4dfdeb93bb679aedeed5d03f26cd5"
+    },
+    {
+     "file": "tokens/sin-inhale-03.opus",
+     "durationMs": 480,
+     "bytes": 1664,
+     "sha256": "ad4ab78333d3d754412eb59b7bd702c8b5b3912892a9261c50e9ee141f889403"
+    },
+    {
+     "file": "tokens/sin-inhale-04.opus",
+     "durationMs": 270,
+     "bytes": 1014,
+     "sha256": "348cb29799e16dcbb5e2ffa2990bef2106ce0cadfc41ecd7b17f3835a4fa5599"
+    }
+   ],
+   "sigh": [
+    {
+     "file": "tokens/sin-sigh-00.opus",
+     "durationMs": 680,
+     "bytes": 2343,
+     "sha256": "b46944aaa26d3e81181afbee3778ef85e0b1192e02ec55345e9d8c0f9e74958f"
+    },
+    {
+     "file": "tokens/sin-sigh-01.opus",
+     "durationMs": 750,
+     "bytes": 2519,
+     "sha256": "f62d08ef2cb68447238b047561166e0f8068c4f3f826e78dc6c437cd3a634b6c"
+    },
+    {
+     "file": "tokens/sin-sigh-02.opus",
+     "durationMs": 640,
+     "bytes": 2009,
+     "sha256": "18fbaee7d5e36c15c763bbea2b6b02fa1de91e007858964c814ccfcae7d41610"
+    },
+    {
+     "file": "tokens/sin-sigh-03.opus",
+     "durationMs": 820,
+     "bytes": 2704,
+     "sha256": "d16d5d4ab2d305e817baed5adab5f6b23a36275eea1b2cacba8cf84e0be931bc"
+    },
+    {
+     "file": "tokens/sin-sigh-04.opus",
+     "durationMs": 480,
+     "bytes": 1740,
+     "sha256": "1b1ed68dee89663987c873aca5fa26c8199551aac2d592143ddfd0d5e32fecf3"
+    }
+   ]
+  },
+  "mirai": {
+   "laugh": [
+    {
+     "file": "tokens/mirai-laugh-00.opus",
+     "durationMs": 770,
+     "bytes": 3027,
+     "sha256": "b6c38babe87f70fef2786357d75d59d00b0c09c3dc972a6b08adea61dcf3e1ee"
+    },
+    {
+     "file": "tokens/mirai-laugh-01.opus",
+     "durationMs": 560,
+     "bytes": 2229,
+     "sha256": "2f9cef4d9c92ce11d3269201cfc244f10c91ae29019de1757b0203a77f3018f0"
+    },
+    {
+     "file": "tokens/mirai-laugh-02.opus",
+     "durationMs": 720,
+     "bytes": 2902,
+     "sha256": "5fed2cabf93a0aa3f5dcee308e5bc3670a452c3b5e4322de14ed8041d0e39262"
+    },
+    {
+     "file": "tokens/mirai-laugh-03.opus",
+     "durationMs": 770,
+     "bytes": 2993,
+     "sha256": "06c4290488917f60faa1d90e9235856f107de2ccccd084eb354b48c5014a41c7"
+    },
+    {
+     "file": "tokens/mirai-laugh-04.opus",
+     "durationMs": 760,
+     "bytes": 3050,
+     "sha256": "c4366ce0b32d41ec3406f7de0605fe7d00d8246d7aeb466ba926b6e7f4a95621"
+    },
+    {
+     "file": "tokens/mirai-laugh-05.opus",
+     "durationMs": 850,
+     "bytes": 2713,
+     "sha256": "192466d7b8a93140dfb4d44a61adb4caffd78d08f853f6ef828abfd61cce5ba5"
+    },
+    {
+     "file": "tokens/mirai-laugh-06.opus",
+     "durationMs": 740,
+     "bytes": 2906,
+     "sha256": "f0c1b1482be453eaaace28cf7b2e080e0a5901ed45606f461fca3df8d06bfd7a"
+    },
+    {
+     "file": "tokens/mirai-laugh-07.opus",
+     "durationMs": 870,
+     "bytes": 2783,
+     "sha256": "901d14c1ce78873ed91a4233ccd9cd0108900ae9b757080db9d4d6f1d84b0528"
+    },
+    {
+     "file": "tokens/mirai-laugh-08.opus",
+     "durationMs": 810,
+     "bytes": 3014,
+     "sha256": "a51bb8c02a294c8f77a8e98ff8d5efd8b0ae306fd042770452d4266c705e5ecf"
+    },
+    {
+     "file": "tokens/mirai-laugh-09.opus",
+     "durationMs": 890,
+     "bytes": 2919,
+     "sha256": "5ad45ee3b1a17e451eeb408157b50552a39485687440ed323da13827c96fcf42"
+    }
+   ],
+   "inhale": [
+    {
+     "file": "tokens/mirai-inhale-00.opus",
+     "durationMs": 350,
+     "bytes": 1131,
+     "sha256": "6c699332ceb193d449a882cbe48d92f99cdd00a11ad762a62bd53e402f825e92"
+    },
+    {
+     "file": "tokens/mirai-inhale-01.opus",
+     "durationMs": 380,
+     "bytes": 1347,
+     "sha256": "9984774de7b7f9046537315470757b00f2a90c0af67a7d5f25cf08c9e1820b49"
+    },
+    {
+     "file": "tokens/mirai-inhale-02.opus",
+     "durationMs": 330,
+     "bytes": 1180,
+     "sha256": "1e00ba91e7706a527c718d2d925aad6c12abeeb100ab0a5490baebc72cbbc9cb"
+    },
+    {
+     "file": "tokens/mirai-inhale-03.opus",
+     "durationMs": 290,
+     "bytes": 1007,
+     "sha256": "7676766d03dea9d0f688304b33977ab68362888eaf79edf375af318a580ee6c5"
+    },
+    {
+     "file": "tokens/mirai-inhale-04.opus",
+     "durationMs": 270,
+     "bytes": 1048,
+     "sha256": "88b01027c2d2c9961b64bae537d65bfc95729fc9f2b05425a13eca91521428f9"
+    }
+   ],
+   "sigh": [
+    {
+     "file": "tokens/mirai-sigh-00.opus",
+     "durationMs": 430,
+     "bytes": 1614,
+     "sha256": "fa30280365bd22b0ec7d75877bbb28a63608a6c9f9b73f2d98cb5e040eec983d"
+    },
+    {
+     "file": "tokens/mirai-sigh-01.opus",
+     "durationMs": 830,
+     "bytes": 2708,
+     "sha256": "80f08f0fe8030f3cd6168f4afbd5908cfd0a976826924cea0519fd1cb90a9082"
+    },
+    {
+     "file": "tokens/mirai-sigh-02.opus",
+     "durationMs": 570,
+     "bytes": 2104,
+     "sha256": "386091e144838743bf5b55905c1ccbc4214f262395e1142db30c12124cd6e31c"
+    },
+    {
+     "file": "tokens/mirai-sigh-03.opus",
+     "durationMs": 350,
+     "bytes": 1250,
+     "sha256": "fb3fe1392f2a724366f69d6df5a7afade111dcfb7dcc57be7379f8243ecb7200"
+    },
+    {
+     "file": "tokens/mirai-sigh-04.opus",
+     "durationMs": 890,
+     "bytes": 2937,
+     "sha256": "510923f5af1d75d5f4ddd8488104ba2cf9958f20892a051115a4ad96ddb0f3bf"
+    }
+   ]
+  }
+ },
+ "totalTokens": 190,
+ "totalBytes": 394770
+}
