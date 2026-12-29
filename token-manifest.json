@@ -1221,8 +1221,136 @@
      "sha256": "510923f5af1d75d5f4ddd8488104ba2cf9958f20892a051115a4ad96ddb0f3bf"
     }
    ]
+  },
+  "prin": {
+   "laugh": [
+    {
+     "file": "tokens/prin-laugh-00.opus",
+     "durationMs": 720,
+     "bytes": 2343,
+     "sha256": "0f87ed85af0d5e48e92bf48463209b049f3d88e857b5f5988ac48b3dad04a0ca"
+    },
+    {
+     "file": "tokens/prin-laugh-01.opus",
+     "durationMs": 680,
+     "bytes": 2190,
+     "sha256": "ee80c98b3c48dec90edea8c7ed889dfce50f2213e406bea19c5ee7bf2ec1701f"
+    },
+    {
+     "file": "tokens/prin-laugh-02.opus",
+     "durationMs": 640,
+     "bytes": 2423,
+     "sha256": "1ed20250d9131840cca6aae6c5d53d14525008fe18654b0616b46fee8b1ac2ad"
+    },
+    {
+     "file": "tokens/prin-laugh-03.opus",
+     "durationMs": 710,
+     "bytes": 2338,
+     "sha256": "e69565f00771957eb529aca676500037e157aa2392de878b6aa8e367e6fc6ef4"
+    },
+    {
+     "file": "tokens/prin-laugh-04.opus",
+     "durationMs": 750,
+     "bytes": 2465,
+     "sha256": "7d74f34e5d28dda46f789142bc34a61291d06c0df7b1e98d40fde2e58451384a"
+    },
+    {
+     "file": "tokens/prin-laugh-05.opus",
+     "durationMs": 690,
+     "bytes": 2276,
+     "sha256": "b5693d317560af07997c91a95cadd1831cfbb847591400eaff88cb3ac88aa91a"
+    },
+    {
+     "file": "tokens/prin-laugh-06.opus",
+     "durationMs": 710,
+     "bytes": 2354,
+     "sha256": "41ccc51d49ec96fe6903c0dbeee2f132ba1baaf78a89b968a710435fb15b7401"
+    },
+    {
+     "file": "tokens/prin-laugh-07.opus",
+     "durationMs": 830,
+     "bytes": 3155,
+     "sha256": "9bc915ff070ca19add7d7366896b5281b9e5805be281f59bfe075ef76db9b0ee"
+    },
+    {
+     "file": "tokens/prin-laugh-08.opus",
+     "durationMs": 800,
+     "bytes": 2655,
+     "sha256": "af848525b11b2dcffeccce019f7819483b7d148a1542d56f1ecb407789b7d6e9"
+    },
+    {
+     "file": "tokens/prin-laugh-09.opus",
+     "durationMs": 710,
+     "bytes": 2337,
+     "sha256": "1aeb746555de958f89d8a70a32d6afe7dd9ad87c6e1448d9d09256daa9100cb3"
+    }
+   ],
+   "inhale": [
+    {
+     "file": "tokens/prin-inhale-00.opus",
+     "durationMs": 390,
+     "bytes": 1421,
+     "sha256": "c2f4b988a8880da09a8c5816454c68e0c6611b166cd1a0413c2e9820277bf3c7"
+    },
+    {
+     "file": "tokens/prin-inhale-01.opus",
+     "durationMs": 420,
+     "bytes": 1473,
+     "sha256": "316947218445cf777e57eededb2b947e9088c1316de09c0f7b866abf042fad17"
+    },
+    {
+     "file": "tokens/prin-inhale-02.opus",
+     "durationMs": 360,
+     "bytes": 1289,
+     "sha256": "ab8ae99425676923b013e191b0cb3ff2990e07e81ed69f699e01012868f4e2c1"
+    },
+    {
+     "file": "tokens/prin-inhale-03.opus",
+     "durationMs": 450,
+     "bytes": 1683,
+     "sha256": "de5bf507ece1fc1ad49ad3a5d4dac5e4bfa8d47b151b2feae3519cb70780b166"
+    },
+    {
+     "file": "tokens/prin-inhale-04.opus",
+     "durationMs": 340,
+     "bytes": 1309,
+     "sha256": "449235efc9769706c1ebf340ae7a8ffd8c3d8732a63b81d4d29eb3b377db3d4a"
+    }
+   ],
+   "sigh": [
+    {
+     "file": "tokens/prin-sigh-00.opus",
+     "durationMs": 670,
+     "bytes": 2171,
+     "sha256": "5424801f10e2cfc1bc36817d906624042a3759b9fe09a877c8c4677e907d9697"
+    },
+    {
+     "file": "tokens/prin-sigh-01.opus",
+     "durationMs": 630,
+     "bytes": 2190,
+     "sha256": "8a53850f42ac5bd08e5516f40882730f3bdd1a1fe9424fa179c7b42babf5dfd5"
+    },
+    {
+     "file": "tokens/prin-sigh-02.opus",
+     "durationMs": 590,
+     "bytes": 2075,
+     "sha256": "7725df0e92c9fff3351e5cbb06c8e9f56166fac160849ef9273af90f50c23333"
+    },
+    {
+     "file": "tokens/prin-sigh-03.opus",
+     "durationMs": 810,
+     "bytes": 2739,
+     "sha256": "f10541c19e637fa4b27d31f42e2570650a867809644da6c00ef4f6b1a7cd21f6"
+    },
+    {
+     "file": "tokens/prin-sigh-04.opus",
+     "durationMs": 550,
+     "bytes": 1898,
+     "sha256": "9e7feb3238e605e048cb73b0dbd9a2bd1daa4d7babaf843de068b80d4d909783"
+    }
+   ]
   }
  },
- "totalTokens": 190,
- "totalBytes": 394770
+ "totalTokens": 210,
+ "totalBytes": 437554
 }
